@@ -1,0 +1,51 @@
+# ==========================================
+# Java & Compiler Output Files
+# ==========================================
+*.class
+*.ear
+*.war
+*.rar
+bin/
+out/
+target/
+
+# ==========================================
+# Executable Artifacts
+# ==========================================
+*.jar
+*.exe
+
+# ==========================================
+# IDE & System Configuration Files
+# ==========================================
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# Temporary Files & Terminal Logs
+# ==========================================
+sources.txt
+*.log
+
+# ==========================================
+# Application Output Exclusions (Keep Structure)
+# ==========================================
+# Allow folders to be uploaded, but ignore dynamic decrypted files
+decrypted_files/*
+!decrypted_files/.gitkeep
