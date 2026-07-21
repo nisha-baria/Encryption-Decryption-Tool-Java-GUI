@@ -23,10 +23,13 @@ A modern, enterprise-grade Java desktop application that provides localized, har
 
 ### 🧩 Binary Package Structure
 All generated ciphertexts and encrypted files follow a custom, safe binary layout:
+
+```text
 +-------------------+-----------------+------------------+----------------+------------------+----------------+-----------------------+
 | Magic Header      | Version Byte    | Salt Length Byte | IV Length Byte | Salt Bytes       | IV Bytes       | Encrypted Ciphertext  |
 | "ENCR" (4 Bytes)  | 0x01 (1 Byte)   | 0x10 (1 Byte)    | 0x0C (1 Byte)  | (16 Bytes)       | (12 Bytes)     | + Auth Tag (16 Bytes) |
 +-------------------+-----------------+------------------+----------------+------------------+----------------+-----------------------+
+```
 
 ## ✨ Key Features
 
